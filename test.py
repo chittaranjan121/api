@@ -3,7 +3,7 @@ from pydantic import BaseModel
 
 app = FastAPI()
 
-# ✅ 1. Define the Pydantic model properly
+## ✅ 1. Define the Pydantic model properly
 class SubtractModel(BaseModel):
     a: int
     b: int
